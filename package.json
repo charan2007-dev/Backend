@@ -1,0 +1,1 @@
+{"name":"connectly-server","type":"module","scripts":{"dev":"node --watch server.js","start":"node server.js"},"dependencies":{"bcryptjs":"^3.0.2","cookie-parser":"^1.4.7","dotenv":"^16.4.7","express":"^5.1.0","express-rate-limit":"^7.5.0","jsonwebtoken":"^9.0.2","mongoose":"^8.24.15","multer":"^2.0.2","socket.io":"^4.8.4"}}
